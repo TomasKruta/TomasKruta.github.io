@@ -44,7 +44,7 @@
   padding: 7px 11px; border-radius: 10px;
   background: rgba(17, 19, 31, 0.86); border: 1px solid color-mix(in srgb, var(--color-accent) 45%, var(--color-divider));
 }
-.s3d__tag b { font: 600 13px/1.2 var(--font-heading); color: var(--color-text); }
+.s3d__tag b { font: 600 13px/1.2 var(--font-body); color: var(--color-text); }
 .s3d__tag small { font: 400 11px/1.25 var(--font-mono); color: var(--color-neutral-400); }
 .s3d__label--right .s3d__line { left: 5px; }
 .s3d__label--right .s3d__tag { left: 40px; }
@@ -85,7 +85,7 @@
 .s3d__open {
   position: absolute; right: 16px; bottom: 16px; z-index: 3; pointer-events: auto; cursor: pointer;
   display: inline-flex; align-items: center; gap: 8px;
-  font: 600 14px/1 var(--font-heading); letter-spacing: 0.02em; color: #1a1206;
+  font: 600 14px/1 var(--font-body); letter-spacing: 0.02em; color: #1a1206;
   background: var(--color-accent); border: 0; border-radius: 999px; padding: 13px 20px;
   box-shadow: 0 6px 24px color-mix(in srgb, var(--color-accent) 40%, transparent);
   transition: transform 160ms ease, background 160ms ease;

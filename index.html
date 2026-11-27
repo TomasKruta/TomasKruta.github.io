@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#161826">
+<meta name="theme-color" content="#0c0d11">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tomaskruta.dev/">
@@ -27,10 +27,11 @@
 <meta name="twitter:description" content="Tomáš Krůta, student Mikulášského gymnázia v Plzni. Programuji roboty, hry a weby. Projekty, výsledky z hackathonů a olympiád a kontakt.">
 <meta name="twitter:image" content="https://tomaskruta.dev/assets/Portrait.webp">
 
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-600-latin.woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/nocturne.css">
 <link rel="stylesheet" href="css/portfolio.css">
-<link rel="preload" as="image" href="assets/Portrait.webp" imagesrcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" imagesizes="210px" fetchpriority="high">
+<link rel="preload" as="image" href="assets/Portrait.webp" imagesrcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" imagesizes="460px" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,30 +159,20 @@
 <symbol id="i-hls" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10 9.5v5l4.5-2.5-4.5-2.5z"/></g></symbol>
 <symbol id="i-terminal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M7 10l3 2.5L7 15M12.5 15H17"/></g></symbol>
 <symbol id="i-window" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18M6 6.8h.01M9 6.8h.01"/></g></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></g></symbol>
+<symbol id="i-cursor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5 19 10l-6.2 1.8L10.5 18z"/><path d="m13 12 5 5"/></g></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19.5 6v5.5c0 4.4-3.1 8.2-7.5 9.5-4.4-1.3-7.5-5.1-7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="10" rx="3"/><path d="M9.5 17l1.3-2.2h2.4l1.3 2.2"/><circle cx="7.8" cy="11.6" r="1.6"/><circle cx="16.2" cy="11.6" r="1.6"/></g></symbol>
+<symbol id="i-arm" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.5h9"/><path d="M8.5 20.5V16l4.5-5.5 4.5 2"/><path d="m17.5 12.5 2.5-2.5M17.5 12.5l1.5 3"/><circle cx="8.5" cy="16" r="1.4"/><circle cx="13" cy="10.5" r="1.4"/></g></symbol>
 </defs></svg>
-
-<!-- Detection cursor. Built by portfolio.js only on a fine pointer with motion
-     allowed; inert markup otherwise. -->
-<div class="reticle" id="reticle" aria-hidden="true">
-  <span class="reticle__corner reticle__corner--nw"></span>
-  <span class="reticle__corner reticle__corner--ne"></span>
-  <span class="reticle__corner reticle__corner--sw"></span>
-  <span class="reticle__corner reticle__corner--se"></span>
-  <span class="reticle__scan" data-reticle-scan></span>
-  <span class="reticle__label" data-reticle-label>
-    <span class="reticle__dot"></span>
-    <span data-reticle-text></span>
-  </span>
-</div>
 
 <nav class="nav">
   <div class="nav-inner">
-    <span class="nav-brand"><img class="nav-brand__icon" src="assets/favicon.svg" alt="" width="24" height="24">Tomáš Krůta</span>
+    <a class="nav-brand" href="#top"><img class="nav-brand__icon" src="assets/favicon.svg" alt="" width="20" height="20">Tomáš Krůta</a>
     <div class="nav-links">
       <a href="#projekty" data-cs="Projekty" data-en="Work">Projekty</a>
       <a href="#uspechy" data-cs="Úspěchy" data-en="Achievements">Úspěchy</a>
       <a href="#o-mne" data-cs="O mně" data-en="About">O mně</a>
-      <a href="#cv" data-cs="Zkušenosti" data-en="Experience">Zkušenosti</a>
       <a href="#kontakt" data-cs="Kontakt" data-en="Contact">Kontakt</a>
     </div>
     <button type="button" class="btn btn-secondary" id="lang-toggle" aria-label="Switch to English">EN</button>
@@ -193,88 +184,108 @@
 <!-- ==================== hero ==================== -->
 <section class="hero">
   <div class="hero__inner">
-    <div class="hero__main">
-      <div class="hero__titlewrap">
-        <img class="hero-photo" src="assets/Portrait.webp" srcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" sizes="(max-width: 700px) 96px, 172px" alt="Tomáš Krůta" width="861" height="861" fetchpriority="high">
-        <div class="hero__heading">
-          <h1 class="hero__name">Tomáš Krůta</h1>
-          <p id="hero-h1" class="hero__cycler"><span class="sr-only"
-            data-cs="Programuji roboty, hry a nástroje. Tvořím weby. Modeluji díly pro 3D tisk. Propojuji hardware se softwarem."
-            data-en="I build robots, games and tools. I build websites. I model parts for 3D printing. I connect hardware and software.">Programuji roboty, hry a nástroje. Tvořím weby. Modeluji díly pro 3D tisk. Propojuji hardware se softwarem.</span><span data-hero-text aria-hidden="true">Programuji roboty.</span><span class="hero__caret" aria-hidden="true"></span></p>
-        </div>
-      </div>
+    <div class="hero__text">
+      <h1 class="hero__title" data-cs="Programuju, pájím a modeluju." data-en="I code, solder and design.">Programuju, pájím a modeluju.</h1>
       <p class="hero__intro"
-        data-cs="Studuji na Mikulášském gymnáziu v Plzni. Nejvíc mě baví projekty, kde se software potkává s hardwarem: SLAM navigace na čtyřnohém robotovi nebo robotická ruka, kterou jsem si sám navrhl."
-        data-en="I'm a student at Mikulášské gymnázium in Plzeň. I like projects where software meets hardware most: SLAM navigation on a quadruped robot, or a robotic arm I designed myself.">Studuji na Mikulášském gymnáziu v Plzni. Nejvíc mě baví projekty, kde se software potkává s hardwarem: SLAM navigace na čtyřnohém robotovi nebo robotická ruka, kterou jsem si sám navrhl.</p>
+        data-cs="Jsem programátor z Plzně a studuju na Mikulášském gymnáziu. Zajímá mě cokoli, co bliká nebo se hýbe. Baví mě matematika, fyzika, programování, elektrotechnika a 3D modelování."
+        data-en="I'm a programmer from Pilsen and a student at Mikulášské gymnázium. I'm into anything that blinks or moves, and I enjoy maths, physics, programming, electronics and 3D modelling.">Jsem programátor z Plzně a studuju na Mikulášském gymnáziu. Zajímá mě cokoli, co bliká nebo se hýbe. Baví mě matematika, fyzika, programování, elektrotechnika a 3D modelování.</p>
+      <!-- "Teď / Now": položky jsou v poli NOW_ITEMS v js/portfolio.js -->
+      <p class="hero__now" id="hero-now" hidden></p>
       <div class="hero__actions">
         <a class="btn btn-primary" href="#projekty" data-cs="Projekty" data-en="See the work">Projekty</a>
-        <a class="btn btn-secondary" href="https://github.com/tomaskruta" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-secondary" href="#kontakt" data-cs="Kontakt" data-en="Contact">Kontakt</a>
+        <a class="btn btn-secondary" href="https://github.com/tomaskruta" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</a>
       </div>
+      <!-- Slot na fotku / krátké video z práce. Skrytý (atribut hidden), dokud
+           není soubor. Zapnutí: soubor dej do assets/work/, odkomentuj img NEBO video
+           níže (to druhé smaž), doplň popisek (cs i en) a smaž atribut hidden. -->
+      <figure class="hero__work" hidden>
+        <!-- <img class="hero__work-media" src="assets/work/SOUBOR.jpg" alt="" width="1600" height="1000" loading="lazy"> -->
+        <!-- <video class="hero__work-media" src="assets/work/SOUBOR.mp4" poster="assets/work/SOUBOR.jpg" autoplay muted loop playsinline></video> -->
+        <figcaption class="hero__work-caption" data-cs="" data-en=""></figcaption>
+      </figure>
     </div>
-
-    <aside class="creds">
-      <p class="creds__label" data-cs="Vybraná ocenění" data-en="Selected awards">Vybraná ocenění</p>
-
-      <a class="creds__lead" href="projects/aimtec-hackathon-2026/">
-        <span class="creds__lead-place">1.</span>
-        <img class="complogo complogo--lead" src="assets/competitions/aimtec.webp" alt="" width="96" height="96" loading="lazy">
-        <span class="creds__lead-text">
-          <span class="creds__event">Aimtec Hackathon 2026</span>
-          <span class="creds__meta">
-            <span data-cs="20. - 22. 3. 2026" data-en="20 - 22 Mar 2026">20. - 22. 3. 2026</span>
-            <span class="creds__go" data-cs="detail projektu →" data-en="project details →">detail projektu →</span>
-          </span>
-        </span>
-      </a>
-
-      <ul class="creds__list">
-        <li>
-          <span class="creds__place">1.</span>
-          <img class="complogo" src="assets/competitions/programujsi.webp" alt="" width="96" height="96" loading="lazy">
-          <span data-cs="Programuj.si, krajské kolo" data-en="Programuj.si, regional round">Programuj.si, krajské kolo</span>
-        </li>
-        <li>
-          <span class="creds__place">2.</span>
-          <img class="complogo" src="assets/competitions/sitport.png" alt="" width="64" height="64" loading="lazy">
-          <span>EPIC Tower Hackathon 2026</span>
-        </li>
-        <li>
-          <span class="creds__place">2.</span>
-          <img class="complogo" src="assets/competitions/aiolympiada.webp" alt="" width="96" height="96" loading="lazy">
-          <span data-cs="AI olympiáda, krajské kolo" data-en="AI Olympiad, regional round">AI olympiáda, krajské kolo</span>
-        </li>
-        <li>
-          <span class="creds__place">1.</span>
-          <img class="complogo" src="assets/competitions/naboj.svg" alt="" width="96" height="96" loading="lazy">
-          <span data-cs="Náboj Junior, krajské kolo" data-en="Náboj Junior, regional round">Náboj Junior, krajské kolo</span>
-        </li>
-      </ul>
-
-      <a class="creds__all" href="#uspechy" data-cs="Všechny výsledky" data-en="All results">Všechny výsledky</a>
-    </aside>
+    <figure class="hero__media">
+      <img src="assets/Portrait.webp" srcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" sizes="(max-width: 900px) 70vw, 460px" alt="Tomáš Krůta" width="861" height="861" fetchpriority="high">
+    </figure>
   </div>
 
+  <div class="wins-wrap">
+    <ul class="golds" aria-label="Vybraná umístění">
+      <li><a class="gold" href="projects/aimtec-hackathon-2026/">
+        <img class="gold__logo" src="assets/competitions/aimtec.webp" alt="" width="64" height="64">
+        <span class="gold__place" data-cs="1. místo" data-en="1st place">1. místo</span>
+        <span class="gold__name" data-cs="Aimtec Hackathon" data-en="Aimtec Hackathon">Aimtec Hackathon</span>
+        <span class="gold__year">2026</span>
+      </a></li>
+      <li><a class="gold" href="#uspechy">
+        <img class="gold__logo" src="assets/competitions/programujsi.webp" alt="" width="64" height="64">
+        <span class="gold__place" data-cs="1. místo" data-en="1st place">1. místo</span>
+        <span class="gold__name" data-cs="Programuj.si, krajské kolo" data-en="Programuj.si, regional round">Programuj.si, krajské kolo</span>
+        <span class="gold__year">2025/26</span>
+      </a></li>
+      <li><a class="gold" href="#uspechy">
+        <img class="gold__logo" src="assets/competitions/naboj.svg" alt="" width="64" height="64">
+        <span class="gold__place" data-cs="1. místo" data-en="1st place">1. místo</span>
+        <span class="gold__name" data-cs="Náboj Junior, krajské kolo" data-en="Náboj Junior, regional round">Náboj Junior, krajské kolo</span>
+        <span class="gold__year">2025/26</span>
+      </a></li>
+      <li><a class="gold" href="projects/epic-tower-hackathon-2026/">
+        <img class="gold__logo" src="assets/competitions/sitport.png" alt="" width="64" height="64">
+        <span class="gold__place" data-cs="2. místo" data-en="2nd place">2. místo</span>
+        <span class="gold__name" data-cs="EPIC Tower Hackathon" data-en="EPIC Tower Hackathon">EPIC Tower Hackathon</span>
+        <span class="gold__year">2026</span>
+      </a></li>
+      <li><a class="gold" href="#uspechy">
+        <img class="gold__logo" src="assets/competitions/aiolympiada.webp" alt="" width="64" height="64">
+        <span class="gold__place" data-cs="2. místo" data-en="2nd place">2. místo</span>
+        <span class="gold__name" data-cs="AI olympiáda, krajské kolo" data-en="AI Olympiad, regional round">AI olympiáda, krajské kolo</span>
+        <span class="gold__year">2025/26</span>
+      </a></li>
+    </ul>
+  </div>
 </section>
 
 <div class="container">
 
   <!-- ==================== projects ==================== -->
   <section id="projekty">
-    <h2 class="section-title" data-cs="Projekty" data-en="Work">Projekty</h2>
+    <header class="section-head">
+      <h2 class="section-title" data-cs="Projekty" data-en="Work">Projekty</h2>
+    </header>
 
-    <h3 class="group-title" data-cs="Probíhá" data-en="In progress">Probíhá</h3>
+    <h3 class="sub-title" data-cs="Probíhá" data-en="In progress">Probíhá</h3>
 
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>Unitree Go2: SLAM navigace s hlasovým ovládáním</h4>
-        <p class="entry__meta">TechTower / SitPort</p>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Čtyřnohý robot Unitree Go2 EDU se má v budově orientovat pomocí SLAM a poslouchat hlasové povely: sedni, přijď ke mně, jdi po schodech, vejdi do budovy, vyfoť, vrať se. Začínám od nejjednodušších povelů a další přidávám, jak to čas dovolí."
-          data-en="A Unitree Go2 EDU quadruped should find its way around a building using SLAM and follow voice commands: sit, come to me, climb the stairs, enter the building, take a photo, return. I'm starting with the simplest commands and adding more as time allows.">Čtyřnohý robot Unitree Go2 EDU se má v budově orientovat pomocí SLAM a poslouchat hlasové povely: sedni, přijď ke mně, jdi po schodech, vejdi do budovy, vyfoť, vrať se. Začínám od nejjednodušších povelů a další přidávám, jak to čas dovolí.</p>
-        <div class="stack">
+    <ul class="worklist">
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name" data-cs="Robotická ruka" data-en="Robotic arm">Robotická ruka</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Vícekloubová robotická ruka navržená ve Fusion 360, řízená přes ESP32-S3 se servy MG995 a MG90S."
+             data-en="A multi-joint robotic arm designed in Fusion 360, driven by an ESP32-S3 with MG995 and MG90S servos.">Vícekloubová robotická ruka navržená ve Fusion 360, řízená přes ESP32-S3 se servy MG995 a MG90S.</p>
+          <div class="stack">
+          <span class="tag tag-neutral"><svg class="icon" style="color:#FF6A00" aria-hidden="true"><use href="#i-fusion"></use></svg>Fusion 360</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32-S3</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#9CA3B5" aria-hidden="true"><use href="#i-servo"></use></svg>MG995</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#9CA3B5" aria-hidden="true"><use href="#i-servo"></use></svg>MG90S</span>
+        </div>
+        </div>
+      </li>
+
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">Unitree Go2</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Práce se čtyřnohým robotem Unitree Go2 EDU. Učím ho poslouchat hlasové povely: sedni, přijď ke mně, jdi po schodech, vyfoť, vrať se. Začínám od nejjednodušších a další přidávám, jak to čas dovolí."
+             data-en="Working with a Unitree Go2 EDU quadruped. I'm teaching it to follow voice commands: sit, come to me, climb the stairs, take a photo, return. I'm starting with the simplest and adding more as time allows.">Práce se čtyřnohým robotem Unitree Go2 EDU. Učím ho poslouchat hlasové povely: sedni, přijď ke mně, jdi po schodech, vyfoť, vrať se. Začínám od nejjednodušších a další přidávám, jak to čas dovolí.</p>
+          <div class="stack">
           <span class="tag tag-neutral"><svg class="icon" style="color:#7A8395" aria-hidden="true"><use href="#i-ros"></use></svg>ROS2 Foxy</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span>
@@ -283,111 +294,159 @@
           <span class="tag tag-neutral"><svg class="icon" style="color:#76B900" aria-hidden="true"><use href="#i-nvidia"></use></svg>Jetson Orin</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#4F9FDB" aria-hidden="true"><use href="#i-terminal"></use></svg>WSL2</span>
         </div>
-      </div>
-    </div>
-
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>Robotická ruka</h4>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Vícekloubová robotická ruka navržená v Fusion 360, řízená přes ESP32-S3 se servy MG995 a MG90S."
-          data-en="A multi-joint robotic arm designed in Fusion 360, driven by an ESP32-S3 with MG995 and MG90S servos.">Vícekloubová robotická ruka navržená v Fusion 360, řízená přes ESP32-S3 se servy MG995 a MG90S.</p>
-        <div class="stack">
-          <span class="tag tag-neutral"><svg class="icon" style="color:#FF6A00" aria-hidden="true"><use href="#i-fusion"></use></svg>Fusion 360</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32-S3</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#9CA3B5" aria-hidden="true"><use href="#i-servo"></use></svg>MG995</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#9CA3B5" aria-hidden="true"><use href="#i-servo"></use></svg>MG90S</span>
         </div>
-      </div>
-    </div>
+      </li>
 
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>Smart Home</h4>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Domácí automatizace nad Loxone a Philips Hue, rozšířená o vlastní uzly na ESP32 a Raspberry Pi (RGB pásky, PIR detektor pohybu, kapacitní tlačítko). Zatím je to spíš série prototypů než hotový systém a vývoj je momentálně pozastavený. V plánu je MCP server, aby šlo celé prostředí ovládat jazykovým modelem."
-          data-en="Home automation over Loxone and Philips Hue, extended with custom ESP32 and Raspberry Pi nodes (RGB strips, a PIR motion detector, a capacitive button). Still closer to a series of prototypes than a finished system, and development is paused for now. An MCP server is planned so the whole setup can be driven by a language model.">Domácí automatizace nad Loxone a Philips Hue, rozšířená o vlastní uzly na ESP32 a Raspberry Pi (RGB pásky, PIR detektor pohybu, kapacitní tlačítko). Zatím je to spíš série prototypů než hotový systém a vývoj je momentálně pozastavený. V plánu je MCP server, aby šlo celé prostředí ovládat jazykovým modelem.</p>
-        <div class="stack">
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">Smart Home</h4>
+            <span class="status status--paused" data-cs="Pozastaveno" data-en="Paused">Pozastaveno</span>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Domácí automatizace nad Loxone a Philips Hue, rozšířená o vlastní uzly na ESP32 a Raspberry Pi (RGB pásky, PIR detektor pohybu, kapacitní tlačítko). Zatím spíš série prototypů. V plánu je MCP server, aby šlo celé prostředí ovládat jazykovým modelem."
+             data-en="Home automation over Loxone and Philips Hue, extended with custom ESP32 and Raspberry Pi nodes (RGB strips, a PIR motion detector, a capacitive button). Still mostly a series of prototypes. An MCP server is planned so a language model can drive the whole setup.">Domácí automatizace nad Loxone a Philips Hue, rozšířená o vlastní uzly na ESP32 a Raspberry Pi (RGB pásky, PIR detektor pohybu, kapacitní tlačítko). Zatím spíš série prototypů. V plánu je MCP server, aby šlo celé prostředí ovládat jazykovým modelem.</p>
+          <div class="stack">
           <span class="tag tag-neutral"><svg class="icon" style="color:#8DC63F" aria-hidden="true"><use href="#i-loxone"></use></svg>Loxone</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#0065D3" aria-hidden="true"><use href="#i-philipshue"></use></svg>Philips Hue</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#BE687E" aria-hidden="true"><use href="#i-raspberrypi"></use></svg>Raspberry Pi</span>
         </div>
-      </div>
+        </div>
+      </li>
+    </ul>
+
+    <h3 class="sub-title" data-cs="Hotovo" data-en="Shipped">Hotovo</h3>
+
+    <div class="cases">
+      <article class="case case--wide">
+        <img class="case__img" src="projects/robo2026/gallery/robo-soutez-1.jpg" alt="Vozítko Vrchní s modrým kelímkem na trati soutěže ROBO2026" width="2000" height="1500" loading="lazy">
+        <div class="case__text">
+          <p class="case__meta">Techmania Plzeň · <span data-cs="13. místo za design ze 38 týmů" data-en="13th for design out of 38 teams">13. místo za design ze 38 týmů</span></p>
+          <h3 class="case__title"><a class="case__link" href="projects/robo2026/">ROBO2026 – Vrchní</a></h3>
+          <p class="case__desc"
+            data-cs="Autonomní vozítko, které sleduje čáru a veze kelímek se 70 ml vody. Kryt jsme navrhli jako číšníka s očima z RGB LED, knírem a motýlkem."
+            data-en="An autonomous vehicle that follows a line while carrying a cup with 70 ml of water. We designed the cover as a waiter with RGB LED eyes, a moustache and a bow tie.">Autonomní vozítko, které sleduje čáru a veze kelímek se 70 ml vody. Kryt jsme navrhli jako číšníka s očima z RGB LED, knírem a motýlkem.</p>
+          <div class="stack"><span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32</span><span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span><span class="tag tag-neutral"><svg class="icon" style="color:#F5822A" aria-hidden="true"><use href="#i-platformio"></use></svg>PlatformIO</span><span class="tag tag-neutral"><svg class="icon" style="color:#FF6A00" aria-hidden="true"><use href="#i-fusion"></use></svg>Fusion 360</span><span class="tag tag-neutral"><svg class="icon" style="color:#FA6831" aria-hidden="true"><use href="#i-printer3d"></use></svg>PrusaSlicer</span><span class="tag tag-neutral"><svg class="icon" style="color:#00AE42" aria-hidden="true"><use href="#i-bambulab"></use></svg>Bambu Studio</span></div>
+          <div class="case__actions">
+            <a class="btn btn-primary" href="projects/robo2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <img class="case__img" src="projects/aimtec-hackathon-2026/gallery/aimtec-2026-team.jpg" alt="Tým na pódiu Aimtec Hackathonu s výhrou, 3D tiskárnou Prusa Core One" width="1400" height="933" loading="lazy">
+        <div class="case__text">
+          <p class="case__meta">Aimtec Hackathon 2026 · <span data-cs="1. místo a cena publika" data-en="1st place and audience award">1. místo a cena publika</span></p>
+          <h3 class="case__title"><a class="case__link" href="projects/aimtec-hackathon-2026/">Dveře se zavírají</a></h3>
+          <p class="case__desc"
+            data-cs="Tramvajová zastávka z živých dat Plzně. Tramvaje jezdí podle skutečného jízdního řádu, auta podle webkamery."
+            data-en="A tram stop built from Plzeň's live data. Trams follow the real timetable, cars come from a webcam.">Tramvajová zastávka z živých dat Plzně. Tramvaje jezdí podle skutečného jízdního řádu, auta podle webkamery.</p>
+          <div class="stack"><span class="tag tag-neutral"><svg class="icon" style="color:#8E7CC3" aria-hidden="true"><use href="#i-sprite"></use></svg>Phaser 3</span><span class="tag tag-neutral"><svg class="icon" style="color:#F7DF1E" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</span><span class="tag tag-neutral"><svg class="icon" style="color:#9E7CFF" aria-hidden="true"><use href="#i-vite"></use></svg>Vite</span><span class="tag tag-neutral"><svg class="icon" style="color:#2496ED" aria-hidden="true"><use href="#i-docker"></use></svg>Docker</span><span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span><span class="tag tag-neutral"><svg class="icon" style="color:#00A8E8" aria-hidden="true"><use href="#i-scan"></use></svg>YOLO</span><span class="tag tag-neutral"><svg class="icon" style="color:#009688" aria-hidden="true"><use href="#i-fastapi"></use></svg>FastAPI</span><span class="tag tag-neutral"><svg class="icon" aria-hidden="true"><use href="#i-gemini-color"></use></svg>Gemini API</span></div>
+          <div class="case__actions">
+            <a class="btn btn-primary" href="projects/aimtec-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+            <a class="btn btn-secondary" href="https://dveresezaviraji.cz/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <img class="case__img" src="projects/epic-tower-hackathon-2026/gallery/tym-epic-tower.jpg" alt="Tým na EPIC Tower Hackathonu v plzeňském TechToweru" width="1600" height="1200" loading="lazy">
+        <div class="case__text">
+          <p class="case__meta">EPIC Tower Hackathon 2026 · <span data-cs="2. místo" data-en="2nd place">2. místo</span></p>
+          <h3 class="case__title"><a class="case__link" href="projects/epic-tower-hackathon-2026/" data-cs="Cesta historií TechToweru" data-en="A Journey Through TechTower's History">Cesta historií TechToweru</a></h3>
+          <p class="case__desc"
+            data-cs="3D hra v prohlížeči o pivovaru Světovar v letech 1926–1929, který stál tam, kde je dnes TechTower. Hotová za jeden den."
+            data-en="A browser 3D game about the Světovar brewery in 1926–1929, which stood where TechTower is today. Built in one day.">3D hra v prohlížeči o pivovaru Světovar v letech 1926–1929, který stál tam, kde je dnes TechTower. Hotová za jeden den.</p>
+          <div class="stack"><span class="tag tag-neutral"><svg class="icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-threedotjs"></use></svg>Three.js</span><span class="tag tag-neutral"><svg class="icon" style="color:#F7DF1E" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</span></div>
+          <div class="case__actions">
+            <a class="btn btn-primary" href="projects/epic-tower-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+            <a class="btn btn-secondary" href="https://svetovar.fun/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <img class="case__img" src="projects/technika-ma-zlate-dno-2026/gallery/tmz-1.jpg" alt="Týmy u stolů se stavebnicemi Merkur během soutěže Technika má zlaté dno" width="1536" height="1152" loading="lazy">
+        <div class="case__text">
+          <p class="case__meta">Technika má zlaté dno · <span data-cs="2. místo" data-en="2nd place">2. místo</span></p>
+          <h3 class="case__title"><a class="case__link" href="projects/technika-ma-zlate-dno-2026/" data-cs="X-Y zapisovač za čtyři hodiny" data-en="An X-Y plotter in four hours">X-Y zapisovač za čtyři hodiny</a></h3>
+          <p class="case__desc"
+            data-cs="Zapisovač ze stavebnic Merkur a Boffin. Technických problémů bylo hodně, i tak to vyšlo na stříbro."
+            data-en="A plotter from Merkur and Boffin kits. Plenty of technical problems, still enough for silver.">Zapisovač ze stavebnic Merkur a Boffin. Technických problémů bylo hodně, i tak to vyšlo na stříbro.</p>
+          <div class="stack"><span class="tag tag-neutral"><svg class="icon" style="color:#C9A227" aria-hidden="true"><use href="#i-gear"></use></svg>Merkur</span><span class="tag tag-neutral"><svg class="icon" style="color:#8FA3B8" aria-hidden="true"><use href="#i-gear"></use></svg>Boffin</span><span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32</span><span class="tag tag-neutral"><svg class="icon" style="color:#3DDC84" aria-hidden="true"><use href="#i-androidstudio"></use></svg>Android Studio</span><span class="tag tag-neutral"><svg class="icon" style="color:#7F52FF" aria-hidden="true"><use href="#i-kotlin"></use></svg>Kotlin</span></div>
+          <div class="case__actions">
+            <a class="btn btn-primary" href="projects/technika-ma-zlate-dno-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+          </div>
+        </div>
+      </article>
     </div>
 
-    <h3 class="group-title group-title--spaced" data-cs="Hotovo" data-en="Shipped">Hotovo</h3>
-
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>AirCursor</h4>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Ovládání kurzoru myši pomocí sledování ruky přes webkameru."
-          data-en="Mouse cursor control by hand tracking through a webcam.">Ovládání kurzoru myši pomocí sledování ruky přes webkameru.</p>
-        <div class="stack">
+    <ul class="worklist">
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">AirCursor</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Ovládání kurzoru myši sledováním ruky přes webkameru."
+             data-en="Mouse cursor control by hand tracking through a webcam.">Ovládání kurzoru myši sledováním ruky přes webkameru.</p>
+          <div class="stack">
           <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-numpy"></use></svg>numpy</span>
           <span class="tag tag-neutral"><svg class="icon" aria-hidden="true"><use href="#i-opencv-color"></use></svg>OpenCV</span>
           <span class="tag tag-neutral"><svg class="icon" style="color:#0097A7" aria-hidden="true"><use href="#i-mediapipe"></use></svg>MediaPipe</span>
         </div>
-      </div>
-    </div>
-
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>Kartograf</h4>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Samostatná aplikace na učení české geografie, 109 herních prvků, více test/explore módů."
-          data-en="A standalone app for learning Czech geography: 109 game items, several test and explore modes.">Samostatná aplikace na učení české geografie, 109 herních prvků, více test/explore módů.</p>
-        <div class="stack">
-          <span class="tag tag-neutral"><svg class="icon" style="color:#5EA1D6" aria-hidden="true"><use href="#i-maplibre"></use></svg>MapLibre GL JS</span>
         </div>
-      </div>
-    </div>
+      </li>
 
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>NeuroRace</h4>
-        <p class="entry__meta"
-          data-cs="Technická olympiáda, tým HiFocus"
-          data-en="Technická olympiáda, team HiFocus">Technická olympiáda, tým HiFocus</p>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Závodní hra s formulí propojená s NextMind headsetem pro trénink soustředění. Že hra soustředění opravdu trénuje, se nám prokázat nepodařilo, samotnou hru jsme ale dodělali."
-          data-en="A formula racing game wired to a NextMind headset for focus training. We couldn't show that it really trains focus, but the game itself is finished.">Závodní hra s formulí propojená s NextMind headsetem pro trénink soustředění. Že hra soustředění opravdu trénuje, se nám prokázat nepodařilo, samotnou hru jsme ale dodělali.</p>
-        <div class="entry__aside">
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">NeuroRace</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Závodní hra s formulí propojená s NextMind headsetem pro trénink soustředění. Že hra soustředění opravdu trénuje, se nám prokázat nepodařilo, samotnou hru jsme ale dodělali. Technická olympiáda, tým HiFocus."
+             data-en="A formula racing game wired to a NextMind headset for focus training. We could not show that it really trains focus, but the game itself is finished. Technická olympiáda, team HiFocus.">Závodní hra s formulí propojená s NextMind headsetem pro trénink soustředění. Že hra soustředění opravdu trénuje, se nám prokázat nepodařilo, samotnou hru jsme ale dodělali. Technická olympiáda, tým HiFocus.</p>
           <div class="stack">
             <span class="tag tag-neutral"><svg class="icon" style="color:#FFFFFF" aria-hidden="true"><use href="#i-unity"></use></svg>Unity</span>
             <span class="tag tag-neutral"><svg class="icon" style="color:#896FE2" aria-hidden="true"><use href="#i-csharp"></use></svg>C#</span>
             <span class="tag tag-neutral"><svg class="icon" style="color:#E87D0D" aria-hidden="true"><use href="#i-blender"></use></svg>Blender</span>
             <span class="tag tag-neutral"><svg class="icon" style="color:#2FE8C0" aria-hidden="true"><use href="#i-nextmind"></use></svg>NextMind</span>
           </div>
-          <a class="gh-btn" href="https://github.com/HiFocus-Technical-Olympiad-2025-26/NeuroRace" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub</span><span class="gh-btn__arrow" aria-hidden="true">↗</span></a>
         </div>
-      </div>
-    </div>
+        <a class="btn btn-secondary work__link" href="https://github.com/HiFocus-Technical-Olympiad-2025-26/NeuroRace" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub ↗</a>
+      </li>
 
-    <div class="entry rule-top">
-      <div class="entry__head">
-        <h4>VR &amp; AR Headset</h4>
-        <p class="entry__meta" data-cs="FAV ZČU · Tým: OptiForge" data-en="FAV ZČU · Team: OptiForge">FAV ZČU · Tým: OptiForge</p>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="Vlastnoručně stavěný VR a AR headset postavený na Raspberry Pi 5. AR část běží v Pythonu s MediaPipe a OpenCV, VR část jede přes SteamVR. Projekt vzniká s podporou Fakulty aplikovaných věd ZČU."
-          data-en="A hand-built VR and AR headset running on a Raspberry Pi 5. The AR side is written in Python with MediaPipe and OpenCV, the VR side runs through SteamVR. Developed with the support of the Faculty of Applied Sciences, University of West Bohemia.">Vlastnoručně stavěný VR a AR headset postavený na Raspberry Pi 5. AR část běží v Pythonu s MediaPipe a OpenCV, VR část jede přes SteamVR. Projekt vzniká s podporou Fakulty aplikovaných věd ZČU.</p>
-        <div class="entry__aside">
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">FirewallManager</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="GUI nástroj pro správu Windows firewallu."
+             data-en="A GUI tool for managing the Windows firewall.">GUI nástroj pro správu Windows firewallu.</p>
+          <div class="stack">
+          <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-window"></use></svg>CustomTkinter</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#0078D4" aria-hidden="true"><use href="#i-windows"></use></svg>WinUI</span>
+          <span class="tag tag-neutral"><svg class="icon" style="color:#896FE2" aria-hidden="true"><use href="#i-csharp"></use></svg>C#</span>
+        </div>
+        </div>
+      </li>
+
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">VR &amp; AR headset</h4>
+          </div>
+        </div>
+        <div class="work__body">
+          <p data-cs="Vlastnoručně stavěný VR a AR headset na Raspberry Pi 5. AR část běží v Pythonu s MediaPipe a OpenCV, VR část jede přes SteamVR. Vznikl s podporou Fakulty aplikovaných věd ZČU, tým OptiForge."
+             data-en="A hand-built VR and AR headset on a Raspberry Pi 5. The AR side runs in Python with MediaPipe and OpenCV, the VR side through SteamVR. Built with support from the Faculty of Applied Sciences, University of West Bohemia, team OptiForge.">Vlastnoručně stavěný VR a AR headset na Raspberry Pi 5. AR část běží v Pythonu s MediaPipe a OpenCV, VR část jede přes SteamVR. Vznikl s podporou Fakulty aplikovaných věd ZČU, tým OptiForge.</p>
           <div class="stack">
             <span class="tag tag-neutral"><svg class="icon" style="color:#BE687E" aria-hidden="true"><use href="#i-raspberrypi"></use></svg>Raspberry Pi 5</span>
             <span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span>
@@ -397,144 +456,113 @@
             <span class="tag tag-neutral"><svg class="icon" aria-hidden="true"><use href="#i-opencv-color"></use></svg>OpenCV</span>
             <span class="tag tag-neutral"><svg class="icon" style="color:#66C0F4" aria-hidden="true"><use href="#i-steam"></use></svg>SteamVR</span>
           </div>
-          <a class="gh-btn" href="https://github.com/FAV-SmartGlasses" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub</span><span class="gh-btn__arrow" aria-hidden="true">↗</span></a>
         </div>
-      </div>
-    </div>
+        <a class="btn btn-secondary work__link" href="https://github.com/FAV-SmartGlasses" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub ↗</a>
+      </li>
 
-    <div class="entry rule-both">
-      <div class="entry__head">
-        <h4>FirewallManager</h4>
-      </div>
-      <div class="entry__body">
-        <p
-          data-cs="GUI nástroj pro správu Windows firewallu."
-          data-en="A GUI tool for managing the Windows firewall.">GUI nástroj pro správu Windows firewallu.</p>
-        <div class="stack">
-          <span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-window"></use></svg>CustomTkinter</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#0078D4" aria-hidden="true"><use href="#i-windows"></use></svg>WinUI</span>
-          <span class="tag tag-neutral"><svg class="icon" style="color:#896FE2" aria-hidden="true"><use href="#i-csharp"></use></svg>C#</span>
+      <li class="work">
+        <div class="work__head">
+          <div>
+            <h4 class="work__name">Kartograf</h4>
+          </div>
         </div>
-      </div>
-    </div>
+        <div class="work__body">
+          <p data-cs="Samostatná aplikace na učení české geografie: 109 herních prvků, několik testovacích a průzkumných módů."
+             data-en="A standalone app for learning Czech geography: 109 game items, several test and explore modes.">Samostatná aplikace na učení české geografie: 109 herních prvků, několik testovacích a průzkumných módů.</p>
+          <div class="stack">
+          <span class="tag tag-neutral"><svg class="icon" style="color:#5EA1D6" aria-hidden="true"><use href="#i-maplibre"></use></svg>MapLibre GL JS</span>
+        </div>
+        </div>
+      </li>
+    </ul>
   </section>
 
   <!-- ==================== achievements ==================== -->
   <section id="uspechy">
-    <h2 class="section-title" data-cs="Úspěchy" data-en="Achievements">Úspěchy</h2>
+    <header class="section-head">
+      <h2 class="section-title" data-cs="Úspěchy" data-en="Achievements">Úspěchy</h2>
+    </header>
 
-    <h3 class="group-title" data-cs="Hackathony a týmové soutěže" data-en="Hackathons and team competitions">Hackathony a týmové soutěže</h3>
+    <h3 class="sub-title" data-cs="Hackathony a týmové soutěže" data-en="Hackathons and team competitions">Hackathony a týmové soutěže</h3>
 
-    <div class="award award--link rule-both">
-      <p class="award__place">
-        <span class="award__num">1.</span>
-        <span class="award__place-label" data-cs="místo" data-en="place">místo</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title"><img class="complogo complogo--award" src="assets/competitions/aimtec.webp" alt="" width="96" height="96" loading="lazy">Aimtec Hackathon 2026</p>
-        <p class="award__date">20. - 22. 3. 2026</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="Vyhráli jsme první místo i cenu publika. Udělali jsme hru „Dveře se zavírají“ na zastávce Sady Pětatřicátníků, která pracuje s živými daty Plzně: tramvaje jezdí podle skutečného jízdního řádu a auta podle webkamery. Za víkend jsme stihli i druhou hru, Czech City Wars."
-          data-en="We took first place and the audience award. We made “Dveře se zavírají”, a game at the Sady Pětatřicátníků tram stop that runs on Plzeň's live data: trams follow the real timetable and cars come from a webcam. Over the weekend we also made a second game, Czech City Wars.">Vyhráli jsme první místo i cenu publika. Udělali jsme hru „Dveře se zavírají“ na zastávce Sady Pětatřicátníků, která pracuje s živými daty Plzně: tramvaje jezdí podle skutečného jízdního řádu a auta podle webkamery. Za víkend jsme stihli i druhou hru, Czech City Wars.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#8E7CC3" aria-hidden="true"><use href="#i-sprite"></use></svg>Phaser 3</span><span class="tag tag-neutral"><svg class="icon" style="color:#F7DF1E" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</span><span class="tag tag-neutral"><svg class="icon" style="color:#9E7CFF" aria-hidden="true"><use href="#i-vite"></use></svg>Vite</span><span class="tag tag-neutral"><svg class="icon" style="color:#2496ED" aria-hidden="true"><use href="#i-docker"></use></svg>Docker</span><span class="tag tag-neutral"><svg class="icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg>Python</span><span class="tag tag-neutral"><svg class="icon" style="color:#00A8E8" aria-hidden="true"><use href="#i-scan"></use></svg>YOLO</span><span class="tag tag-neutral"><svg class="icon" style="color:#009688" aria-hidden="true"><use href="#i-fastapi"></use></svg>FastAPI</span><span class="tag tag-neutral"><svg class="icon" aria-hidden="true"><use href="#i-gemini-color"></use></svg>Gemini API</span></div>
-        <a class="award__link award__stretch" href="projects/aimtec-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
-        <a class="award__link" href="https://dveresezaviraji.cz/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
-      </div>
-    </div>
+    <ol class="results">
+      <li class="result">
+        <p class="result__place"><b>1.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <img class="result__logo" src="assets/competitions/aimtec.webp" alt="" width="96" height="96" loading="lazy">
+        <div class="result__main">
+          <p class="result__event">Aimtec Hackathon 2026</p>
+          <p class="result__date" data-cs="20.–22. 3. 2026" data-en="20–22 Mar 2026">20.–22. 3. 2026</p>
+          <p class="result__note" data-cs="1. místo i cena publika za hru Dveře se zavírají. Za víkend jsme stihli ještě druhou hru, Czech City Wars." data-en="1st place and the audience award for Dveře se zavírají. Over the weekend we also made a second game, Czech City Wars.">1. místo i cena publika za hru Dveře se zavírají. Za víkend jsme stihli ještě druhou hru, Czech City Wars.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-primary" href="projects/aimtec-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+          <a class="btn btn-secondary" href="https://dveresezaviraji.cz/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
+        </div>
+      </li>
+      <li class="result">
+        <p class="result__place"><b>2.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <img class="result__logo" src="assets/competitions/sitport.png" alt="" width="64" height="64" loading="lazy">
+        <div class="result__main">
+          <p class="result__event">EPIC Tower Hackathon 2026</p>
+          <p class="result__date" data-cs="13.–14. 11. 2026" data-en="13–14 Nov 2026">13.–14. 11. 2026</p>
+          <p class="result__note" data-cs="Hackathon SIT Portu na téma „TechTower v historické podobě“. Nakonec jen jeden den, takže hodně intenzivní." data-en="A SIT Port hackathon themed “TechTower as it used to be”. In the end just one day, so very intense.">Hackathon SIT Portu na téma „TechTower v historické podobě“. Nakonec jen jeden den, takže hodně intenzivní.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-primary" href="projects/epic-tower-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+          <a class="btn btn-secondary" href="https://svetovar.fun/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
+        </div>
+      </li>
+      <li class="result">
+        <p class="result__place"><b>2.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <span class="result__logo result__logo--glyph" aria-hidden="true"><svg class="icon"><use href="#i-gear"></use></svg></span>
+        <div class="result__main">
+          <p class="result__event">Technika má zlaté dno</p>
+          <p class="result__date" data-cs="6. 10. 2026" data-en="6 Oct 2026">6. 10. 2026</p>
+          <p class="result__note" data-cs="Týmová soutěž Plzeňského kraje, kategorie gymnázií. Za čtyři hodiny X-Y zapisovač ze stavebnic Merkur a Boffin." data-en="A Plzeň Region team contest, grammar school category. An X-Y plotter from Merkur and Boffin kits in four hours.">Týmová soutěž Plzeňského kraje, kategorie gymnázií. Za čtyři hodiny X-Y zapisovač ze stavebnic Merkur a Boffin.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-primary" href="projects/technika-ma-zlate-dno-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+        </div>
+      </li>
+      <li class="result">
+        <p class="result__place"><b>3.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <img class="result__logo" src="assets/competitions/technickaolympiada-zcu.svg" alt="" width="96" height="96" loading="lazy">
+        <div class="result__main">
+          <p class="result__event">Technická olympiáda</p>
+          <p class="result__date" data-cs="2025/26" data-en="2025/26">2025/26</p>
+          <p class="result__note" data-cs="NeuroRace s týmem HiFocus, závodní hra ovládaná soustředěním přes NextMind headset." data-en="NeuroRace with team HiFocus, a racing game controlled by focus through a NextMind headset.">NeuroRace s týmem HiFocus, závodní hra ovládaná soustředěním přes NextMind headset.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-secondary" href="https://github.com/HiFocus-Technical-Olympiad-2025-26/NeuroRace" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>GitHub ↗</a>
+        </div>
+      </li>
+      <li class="result">
+        <p class="result__place"><b>13.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <img class="result__logo" src="assets/competitions/robo2026.svg" alt="" width="96" height="96" loading="lazy">
+        <div class="result__main">
+          <p class="result__event">ROBO2026, Techmania Plzeň</p>
+          <p class="result__date" data-cs="4. 11. 2026" data-en="4 Nov 2026">4. 11. 2026</p>
+          <p class="result__note" data-cs="13. místo za design ze 38 týmů z celé republiky. Na stavbu jsme měli málo času, příště začneme mnohem dřív." data-en="13th for design out of 38 teams from across the country. We had little time to build; next time we start much earlier.">13. místo za design ze 38 týmů z celé republiky. Na stavbu jsme měli málo času, příště začneme mnohem dřív.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-primary" href="projects/robo2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
+        </div>
+      </li>
+      <li class="result">
+        <p class="result__place"><b>8.</b><span data-cs="místo" data-en="place">místo</span></p>
+        <img class="result__logo" src="assets/competitions/campfire.webp" alt="" width="64" height="64" loading="lazy">
+        <div class="result__main">
+          <p class="result__event">Campfire GameJam</p>
+          <p class="result__date" data-cs="28. 2. – 1. 3. 2026" data-en="28 Feb – 1 Mar 2026">28. 2. – 1. 3. 2026</p>
+          <p class="result__note" data-cs="Můj první hackathon. Tým ItWorksOnMyMachine a hra podle toho fungovala: jen u nás, plugin v Godotu rozbil export na itch.io. Po hackathonu jsme ji zprovoznili." data-en="My first hackathon. Team ItWorksOnMyMachine, and the game lived up to it: it only worked on our machines, a Godot plugin broke the itch.io export. We fixed it afterwards.">Můj první hackathon. Tým ItWorksOnMyMachine a hra podle toho fungovala: jen u nás, plugin v Godotu rozbil export na itch.io. Po hackathonu jsme ji zprovoznili.</p>
+        </div>
+        <div class="result__actions">
+          <a class="btn btn-secondary" href="https://trigware.itch.io/industrial-waters" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
+        </div>
+      </li>
+    </ol>
 
-    <div class="award award--link rule-both">
-      <p class="award__place">
-        <span class="award__num">2.</span>
-        <span class="award__place-label" data-cs="místo" data-en="place">místo</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title"><img class="complogo complogo--award" src="assets/competitions/sitport.png" alt="" width="64" height="64" loading="lazy">EPIC Tower Hackathon 2026</p>
-        <p class="award__date">13. - 14. 11. 2026</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="Hackathon SIT Portu v plzeňském TechToweru na téma „TechTower v historické podobě“. Skončil nakonec jen jeden den, takže to bylo hodně intenzivní. Napsali jsme hru, ve které se projíždí Plzní roku 1926 až do Světovaru, kde dnes TechTower stojí. Postavená je v Three.js."
-          data-en="A SIT Port hackathon at TechTower in Plzeň, themed “TechTower as it used to be”. It ended up lasting just one day, so it was very intense. We wrote a game where you ride through Plzeň in 1926 all the way to Světovar, where TechTower stands today. Built with Three.js.">Hackathon SIT Portu v plzeňském TechToweru na téma „TechTower v historické podobě“. Skončil nakonec jen jeden den, takže to bylo hodně intenzivní. Napsali jsme hru, ve které se projíždí Plzní roku 1926 až do Světovaru, kde dnes TechTower stojí. Postavená je v Three.js.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-threedotjs"></use></svg>Three.js</span><span class="tag tag-neutral"><svg class="icon" style="color:#F7DF1E" aria-hidden="true"><use href="#i-javascript"></use></svg>JavaScript</span></div>
-        <a class="award__link award__stretch" href="projects/epic-tower-hackathon-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
-        <a class="award__link" href="https://svetovar.fun/" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
-      </div>
-    </div>
-
-    <div class="award award--link rule-both">
-      <p class="award__place">
-        <span class="award__num">2.</span>
-        <span class="award__place-label" data-cs="místo" data-en="place">místo</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title">Technika má zlaté dno</p>
-        <p class="award__date">6. 10. 2026</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="Týmová soutěž Plzeňského kraje, 2. místo v kategorii gymnázií. Za čtyři hodiny jsme měli postavit funkční X-Y zapisovač ze stavebnic Merkur a Boffin. Technických problémů bylo hodně, i tak to vyšlo na stříbro."
-          data-en="A Plzeň Region team contest, 2nd place in the grammar school category. We had four hours to build a working X-Y plotter from Merkur and Boffin kits. Plenty of technical problems, but it was still enough for silver.">Týmová soutěž Plzeňského kraje, 2. místo v kategorii gymnázií. Za čtyři hodiny jsme měli postavit funkční X-Y zapisovač ze stavebnic Merkur a Boffin. Technických problémů bylo hodně, i tak to vyšlo na stříbro.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#C9A227" aria-hidden="true"><use href="#i-gear"></use></svg>Merkur</span><span class="tag tag-neutral"><svg class="icon" style="color:#8FA3B8" aria-hidden="true"><use href="#i-gear"></use></svg>Boffin</span><span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32</span><span class="tag tag-neutral"><svg class="icon" style="color:#3DDC84" aria-hidden="true"><use href="#i-androidstudio"></use></svg>Android Studio</span><span class="tag tag-neutral"><svg class="icon" style="color:#7F52FF" aria-hidden="true"><use href="#i-kotlin"></use></svg>Kotlin</span></div>
-        <a class="award__link award__stretch" href="projects/technika-ma-zlate-dno-2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
-      </div>
-    </div>
-
-    <div class="award rule-both">
-      <p class="award__place">
-        <span class="award__num">3.</span>
-        <span class="award__place-label" data-cs="místo" data-en="place">místo</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title"><img class="complogo complogo--award" src="assets/competitions/technickaolympiada-zcu.svg" alt="" width="96" height="96" loading="lazy">Technická olympiáda</p>
-        <p class="award__date">2025/26</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="S týmem HiFocus jsme udělali závodní hru NeuroRace ovládanou soustředěním přes NextMind headset."
-          data-en="With team HiFocus we built NeuroRace, a racing game controlled by focus through a NextMind headset.">S týmem HiFocus jsme udělali závodní hru NeuroRace ovládanou soustředěním přes NextMind headset.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#FFFFFF" aria-hidden="true"><use href="#i-unity"></use></svg>Unity</span><span class="tag tag-neutral"><svg class="icon" style="color:#896FE2" aria-hidden="true"><use href="#i-csharp"></use></svg>C#</span><span class="tag tag-neutral"><svg class="icon" style="color:#2FE8C0" aria-hidden="true"><use href="#i-nextmind"></use></svg>NextMind</span><span class="tag tag-neutral"><svg class="icon" style="color:#E87D0D" aria-hidden="true"><use href="#i-blender"></use></svg>Blender</span><span class="tag tag-neutral"><svg class="icon" style="color:#5DC21E" aria-hidden="true"><use href="#i-gamepad"></use></svg>Xbox</span></div>
-      </div>
-    </div>
-
-    <div class="award award--plain award--link rule-both">
-      <p class="award__place">
-        <span class="award__num">13.</span>
-        <span class="award__place-label" data-cs="místo v designu ze 38 týmů" data-en="place in design out of 38 teams">místo v designu ze 38 týmů</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title"><img class="complogo complogo--award" src="assets/competitions/robo2026.svg" alt="" width="96" height="96" loading="lazy">ROBO2026, Techmania Plzeň</p>
-        <p class="award__date">4. 11. 2026</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="Soutěž autonomních robotických vozítek, 38 týmů z celé republiky, třeba i z Prahy. Vozítko mělo co nejrychleji projet dráhu a nevylít přitom kelímek s vodou. Na stavbu jsme měli málo času, ale za design jsme skončili třináctí. Teď už víme, co nás čeká, a na příští rok plánujeme začít mnohem dřív a hodně věcí vylepšit."
-          data-en="A contest for autonomous robot vehicles, 38 teams from all over the country, Prague included. The vehicle had to cover the course as fast as possible without spilling a cup of water. We had little time to build, but we came 13th for design. Now we know what to expect, and for next year we plan to start much earlier and improve a lot.">Soutěž autonomních robotických vozítek, 38 týmů z celé republiky, třeba i z Prahy. Vozítko mělo co nejrychleji projet dráhu a nevylít přitom kelímek s vodou. Na stavbu jsme měli málo času, ale za design jsme skončili třináctí. Teď už víme, co nás čeká, a na příští rok plánujeme začít mnohem dřív a hodně věcí vylepšit.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg>ESP32</span><span class="tag tag-neutral"><svg class="icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg>C++</span><span class="tag tag-neutral"><svg class="icon" style="color:#F5822A" aria-hidden="true"><use href="#i-platformio"></use></svg>PlatformIO</span><span class="tag tag-neutral"><svg class="icon" style="color:#FF6A00" aria-hidden="true"><use href="#i-fusion"></use></svg>Fusion 360</span><span class="tag tag-neutral"><svg class="icon" style="color:#FA6831" aria-hidden="true"><use href="#i-printer3d"></use></svg>PrusaSlicer</span><span class="tag tag-neutral"><svg class="icon" style="color:#00AE42" aria-hidden="true"><use href="#i-bambulab"></use></svg>Bambu Studio</span></div>
-        <a class="award__link award__stretch" href="projects/robo2026/" data-cs="Detail projektu →" data-en="Project details →">Detail projektu →</a>
-      </div>
-    </div>
-
-    <div class="award award--plain rule-both">
-      <p class="award__place">
-        <span class="award__num">8.</span>
-        <span class="award__place-label" data-cs="místo" data-en="place">místo</span>
-      </p>
-      <div class="award__head">
-        <p class="award__title"><img class="complogo complogo--award" src="assets/competitions/campfire.webp" alt="" width="64" height="64" loading="lazy">Campfire GameJam</p>
-        <p class="award__date">28. 2. - 1. 3. 2026</p>
-      </div>
-      <div class="award__body">
-        <p
-          data-cs="Game jam pořádaný hack clubem a můj první hackathon. Ve čtyřech jsme postavili Industrial Waters, hru ve stylu Factoria, kde se továrna staví v oceánu na cizí planetě. Tým se jmenoval ItWorksOnMyMachine a hra pak podle toho fungovala: jen u nás, plugin pro inventář v Godotu rozbil export do HTML na itch.io. Po hackathonu jsme ji plně zprovoznili."
-          data-en="A game jam run by a hack club, and my first hackathon. Four of us built Industrial Waters, a Factorio-style game where you build a factory in the ocean of an alien planet. Our team was called ItWorksOnMyMachine and the game lived up to it: it only worked on our machines, because an inventory plugin in Godot broke the HTML export to itch.io. After the hackathon we got it fully working.">Game jam pořádaný hack clubem a můj první hackathon. Ve čtyřech jsme postavili Industrial Waters, hru ve stylu Factoria, kde se továrna staví v oceánu na cizí planetě. Tým se jmenoval ItWorksOnMyMachine a hra pak podle toho fungovala: jen u nás, plugin pro inventář v Godotu rozbil export do HTML na itch.io. Po hackathonu jsme ji plně zprovoznili.</p>
-        <div class="stack award__stack"><span class="tag tag-neutral"><svg class="icon" style="color:#478CBF" aria-hidden="true"><use href="#i-godotengine"></use></svg>Godot</span></div>
-        <a class="award__link" href="https://trigware.itch.io/industrial-waters" target="_blank" rel="noopener" data-cs="Zahrát si ↗" data-en="Play it ↗">Zahrát si ↗</a>
-      </div>
-    </div>
-
-    <h3 class="group-title group-title--spaced group-title--filters"
+    <h3 class="sub-title"
         data-cs="Olympiády a soutěže" data-en="Olympiads and competitions">Olympiády a soutěže</h3>
 
     <div class="filters">
@@ -656,134 +684,98 @@
 
   <!-- ==================== about ==================== -->
   <section id="o-mne">
-    <div>
-      <h2 class="section-title" data-cs="O mně" data-en="About">O mně</h2>
-      <p
-        data-cs="Studuji na Mikulášském gymnáziu v Plzni. Nejvíc mě baví místo, kde se software potkává s hardwarem: robotika, počítačové vidění, embedded systémy a edge AI. Matematika a fyzika mě zajímají o to víc, že vysvětlují, jak roboti a senzory vlastně fungují."
-        data-en="I study at Mikulášské gymnázium in Plzeň. What I enjoy most is where software meets hardware: robotics, computer vision, embedded systems and edge AI. Maths and physics interest me all the more because they explain how robots and sensors actually work.">Studuji na Mikulášském gymnáziu v Plzni. Nejvíc mě baví místo, kde se software potkává s hardwarem: robotika, počítačové vidění, embedded systémy a edge AI. Matematika a fyzika mě zajímají o to víc, že vysvětlují, jak roboti a senzory vlastně fungují.</p>
-      <p
-        data-cs="Stavím věci od mechaniky po kód. Pájím a programuju na ESP32, ovládám kurzor gesty ruky přes webkameru (MediaPipe) a pracuju na vlastní robotické ruce. V plánu mám naučit čtyřnohého robota Unitree Go2 poslouchat hlasové povely. Programuju v C++, C# (.NET a Unity), Pythonu a ve webových technologiích."
-        data-en="I build things from mechanics to code. I solder and program ESP32 boards, control a cursor with hand gestures through a webcam (MediaPipe) and am working on my own robotic arm. Next I plan to teach a Unitree Go2 quadruped robot to follow voice commands. I program in C++, C# (.NET and Unity), Python and web technologies.">Stavím věci od mechaniky po kód. Pájím a programuju na ESP32, ovládám kurzor gesty ruky přes webkameru (MediaPipe) a pracuju na vlastní robotické ruce. V plánu mám naučit čtyřnohého robota Unitree Go2 poslouchat hlasové povely. Programuju v C++, C# (.NET a Unity), Pythonu a ve webových technologiích.</p>
-      <p
-        data-cs="Často se účastním soutěží a hackathonů. Mimo techniku jezdím na kole a fotím."
-        data-en="I often take part in competitions and hackathons. Away from tech I ride a bike and take photos.">Často se účastním soutěží a hackathonů. Mimo techniku jezdím na kole a fotím.</p>
-    </div>
-    <figure class="about__figure">
-      <div class="portrait">
-        <img src="assets/Portrait.webp" srcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" sizes="(max-width: 700px) 90vw, 380px" alt="Tomáš Krůta" width="861" height="861">
-      </div>
-    </figure>
-  </section>
-
-  <!-- ==================== experience ==================== -->
-  <section id="cv">
-    <h2 class="section-title" data-cs="Zkušenosti" data-en="Experience">Zkušenosti</h2>
-
-    <h3 class="group-title" data-cs="Vzdělání a spolupráce" data-en="Education and collaborations">Vzdělání a spolupráce</h3>
-
-    <div class="row rule-top">
-      <p class="row__title row__head">Mikulášské gymnázium, Plzeň</p>
-      <div class="row__body">
-        <p data-cs="Student." data-en="Student.">Student.</p>
-      </div>
-    </div>
-
-    <div class="row rule-top">
-      <p class="row__title row__head">SitPort / TechTower</p>
-      <div class="row__body">
+    <div class="about">
+      <div class="about__text">
+        <h2 class="section-title" data-cs="O mně" data-en="About">O mně</h2>
         <p
-          data-cs="SLAM navigace a hlasové ovládání robota Unitree Go2 EDU."
-          data-en="SLAM navigation and voice control for a Unitree Go2 EDU.">SLAM navigace a hlasové ovládání robota Unitree Go2 EDU.</p>
-      </div>
-    </div>
-
-    <div class="row rule-both">
-      <p class="row__title row__head">FAV ZČU · VR &amp; AR Headset</p>
-      <div class="row__body">
+          data-cs="Studuju na Mikulášském gymnáziu v Plzni. Nejvíc mě baví místo, kde se software potkává s hardwarem: robotika, počítačové vidění, embedded systémy a edge AI. Matematika a fyzika mě zajímají o to víc, že vysvětlují, jak roboti a senzory vlastně fungují."
+          data-en="I study at Mikulášské gymnázium in Plzeň. What I enjoy most is where software meets hardware: robotics, computer vision, embedded systems and edge AI. Maths and physics interest me all the more because they explain how robots and sensors actually work.">Studuju na Mikulášském gymnáziu v Plzni. Nejvíc mě baví místo, kde se software potkává s hardwarem: robotika, počítačové vidění, embedded systémy a edge AI. Matematika a fyzika mě zajímají o to víc, že vysvětlují, jak roboti a senzory vlastně fungují.</p>
         <p
-          data-cs="Tým OptiForge. Headset na Raspberry Pi 5, AR část v Pythonu, VR přes SteamVR."
-          data-en="Team OptiForge. A headset on a Raspberry Pi 5, AR side in Python, VR through SteamVR.">Tým OptiForge. Headset na Raspberry Pi 5, AR část v Pythonu, VR přes SteamVR.</p>
+          data-cs="Stavím věci od mechaniky po kód. Pájím a programuju na ESP32, ovládám kurzor gesty ruky přes webkameru a pracuju na vlastní robotické ruce. Často se účastním soutěží a hackathonů. Mimo techniku jezdím na kole a fotím."
+          data-en="I build things from mechanics to code. I solder and program ESP32 boards, control a cursor with hand gestures through a webcam and am working on my own robotic arm. I often take part in competitions and hackathons. Away from tech I ride a bike and take photos.">Stavím věci od mechaniky po kód. Pájím a programuju na ESP32, ovládám kurzor gesty ruky přes webkameru a pracuju na vlastní robotické ruce. Často se účastním soutěží a hackathonů. Mimo techniku jezdím na kole a fotím.</p>
       </div>
+      <figure class="about__figure">
+        <div class="portrait">
+          <img src="assets/Portrait.webp" srcset="assets/Portrait-300.webp 300w, assets/Portrait-600.webp 600w, assets/Portrait.webp 861w" sizes="(max-width: 760px) 70vw, 380px" alt="Tomáš Krůta" width="861" height="861" loading="lazy">
+        </div>
+      </figure>
     </div>
 
-    <h3 class="group-title group-title--spaced" data-cs="Tech stack" data-en="Tech stack">Tech stack</h3>
-    <p class="group-lede"
+    <h3 class="sub-title" data-cs="Vzdělání a spolupráce" data-en="Education and collaborations">Vzdělání a spolupráce</h3>
+    <dl class="facts">
+      <div><dt>Mikulášské gymnázium, Plzeň</dt><dd data-cs="Student" data-en="Student">Student</dd></div>
+      <div><dt>SitPort / TechTower</dt><dd data-cs="Práce s robotem Unitree Go2 EDU" data-en="Working with a Unitree Go2 EDU robot">Práce s robotem Unitree Go2 EDU</dd></div>
+      <div><dt>FAV ZČU · VR &amp; AR headset</dt><dd data-cs="Tým OptiForge. Headset na Raspberry Pi 5, AR část v Pythonu, VR přes SteamVR." data-en="Team OptiForge. A headset on a Raspberry Pi 5, AR side in Python, VR through SteamVR.">Tým OptiForge. Headset na Raspberry Pi 5, AR část v Pythonu, VR přes SteamVR.</dd></div>
+    </dl>
+
+    <h3 class="sub-title" data-cs="Tech stack" data-en="Tech stack">Tech stack</h3>
+    <p class="stack-lede"
       data-cs="Na roboty a hardware píšu v C++ a Pythonu, desktopové aplikace a hry v Unity v C#, počítačové vidění a AI v Pythonu. V algoritmických soutěžích používám C++, jinak to, v čem danou úlohu napíšu nejrychleji."
       data-en="For robots and hardware I write C++ and Python, desktop apps and Unity games in C#, computer vision and AI in Python. In algorithm contests I use C++, otherwise whatever gets the task written fastest.">Na roboty a hardware píšu v C++ a Pythonu, desktopové aplikace a hry v Unity v C#, počítačové vidění a AI v Pythonu. V algoritmických soutěžích používám C++, jinak to, v čem danou úlohu napíšu nejrychleji.</p>
-
     <div class="stackgroups">
-
-      <div class="stackgroups__grid">
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Jazyky" data-en="Languages">Jazyky</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Jazyky" data-en="Languages">Jazyky</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#896FE2" aria-hidden="true"><use href="#i-csharp"></use></svg><span>C#</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#4F86B5" aria-hidden="true"><use href="#i-python"></use></svg><span>Python</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#4787B8" aria-hidden="true"><use href="#i-cplusplus"></use></svg><span>C++</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#4686CC" aria-hidden="true"><use href="#i-typescript"></use></svg><span>TypeScript</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#F7DF1E" aria-hidden="true"><use href="#i-javascript"></use></svg><span>JavaScript</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Robotika a hardware" data-en="Robotics and hardware">Robotika a hardware</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Robotika a hardware" data-en="Robotics and hardware">Robotika a hardware</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#7A8395" aria-hidden="true"><use href="#i-ros"></use></svg><span>ROS2</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#E9453D" aria-hidden="true"><use href="#i-espressif"></use></svg><span>ESP32</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#BE687E" aria-hidden="true"><use href="#i-raspberrypi"></use></svg><span>Raspberry Pi</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#FF6A00" aria-hidden="true"><use href="#i-fusion"></use></svg><span>Fusion 360</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Počítačové vidění" data-en="Computer vision">Počítačové vidění</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Počítačové vidění" data-en="Computer vision">Počítačové vidění</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" aria-hidden="true"><use href="#i-opencv-color"></use></svg><span>OpenCV</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#0097A7" aria-hidden="true"><use href="#i-mediapipe"></use></svg><span>MediaPipe</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="AI" data-en="AI">AI</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="AI" data-en="AI">AI</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#EE4C2C" aria-hidden="true"><use href="#i-pytorch"></use></svg><span>PyTorch</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#FFD21E" aria-hidden="true"><use href="#i-huggingface"></use></svg><span>Hugging Face</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-ollama"></use></svg><span>Ollama</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-lmstudio"></use></svg><span>LM Studio</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" aria-hidden="true"><use href="#i-gemini-color"></use></svg><span>Gemini API</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Web dev" data-en="Web dev">Web dev</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Web dev" data-en="Web dev">Web dev</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#E34F26" aria-hidden="true"><use href="#i-html5"></use></svg><span>HTML</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#3A89C2" aria-hidden="true"><use href="#i-css3"></use></svg><span>CSS</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#61DAFB" aria-hidden="true"><use href="#i-react"></use></svg><span>React</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#ECEEF5" aria-hidden="true"><use href="#i-nextdotjs"></use></svg><span>Next.js</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#3BABC3" aria-hidden="true"><use href="#i-flask"></use></svg><span>Flask</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Aplikace a hry" data-en="Apps and games">Aplikace a hry</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Aplikace a hry" data-en="Apps and games">Aplikace a hry</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#896FE2" aria-hidden="true"><use href="#i-dotnet"></use></svg><span>.NET</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#FFFFFF" aria-hidden="true"><use href="#i-unity"></use></svg><span>Unity</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#478CBF" aria-hidden="true"><use href="#i-godotengine"></use></svg><span>Godot</span></li>
             <li class="stackitem"><img class="stackitem__icon stackitem__icon--img" src="assets/icons/pygame.webp" alt="" width="60" height="60"><span>PyGame</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#E87D0D" aria-hidden="true"><use href="#i-blender"></use></svg><span>Blender</span></li>
-          </ul></div>
-        </details>
-
-        <details class="stackgroup">
-          <summary class="stackgroup__label" data-cs="Systémy a nástroje" data-en="Systems and tools">Systémy a nástroje</summary>
-          <div class="stackgroup__panel"><ul class="stacklist">
+          </ul>
+        </div>
+        <div class="stackgroup">
+          <h4 class="stackgroup__label" data-cs="Systémy a nástroje" data-en="Systems and tools">Systémy a nástroje</h4>
+          <ul class="stacklist">
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#FCC624" aria-hidden="true"><use href="#i-linux"></use></svg><span>Linux</span></li>
             <li class="stackitem"><svg class="icon stackitem__icon" style="color:#2496ED" aria-hidden="true"><use href="#i-docker"></use></svg><span>Docker</span></li>
-          </ul></div>
-        </details>
-      </div>
+          </ul>
+        </div>
     </div>
   </section>
 
@@ -793,9 +785,9 @@
 <section id="kontakt">
   <div class="contact__inner">
     <h2 class="section-title" data-cs="Kontakt" data-en="Contact">Kontakt</h2>
-    <p class="statement statement--contact"><span class="statement__a" data-cs="Napište" data-en="Get in">Napište</span> <span class="statement__b" data-cs="mi." data-en="touch.">mi.</span></p>
-      <a class="btn btn-primary contact__cta" href="mailto:tomas.kruta.dev@outlook.com" data-cs="Napsat e-mail" data-en="Send an email">Napsat e-mail</a>
-      <div class="contact__grid">
+    <p class="statement statement--contact" data-cs="Napište mi." data-en="Get in touch.">Napište mi.</p>
+    <a class="btn btn-primary contact__cta" href="mailto:tomas.kruta.dev@outlook.com" data-cs="Napsat e-mail" data-en="Send an email">Napsat e-mail</a>
+    <div class="contact__grid">
         <div class="contact__item">
           <svg class="icon contact__icon" aria-hidden="true"><use href="#i-mail"></use></svg>
           <div class="contact__text">
@@ -839,7 +831,7 @@
 
 <div class="container">
   <footer class="footer">
-    <span>Tomáš Krůta - Plzeň</span>
+    <span>Tomáš Krůta · Plzeň</span>
     <span>2026</span>
   </footer>
 </div>

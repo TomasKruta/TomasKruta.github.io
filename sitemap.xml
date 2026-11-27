@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tomaskruta.dev/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://tomaskruta.dev/assets/Portrait.webp</image:loc>
       <image:caption>Tomáš Krůta</image:caption>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://tomaskruta.dev/projects/aimtec-hackathon-2026/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://tomaskruta.dev/projects/aimtec-hackathon-2026/gallery/aimtec-2026-team.jpg</image:loc>
       <image:caption>Tým po vyhlášení výsledků Aimtec Hackathonu 2026</image:caption>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://tomaskruta.dev/projects/epic-tower-hackathon-2026/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://tomaskruta.dev/projects/epic-tower-hackathon-2026/gallery/dobova-pohlednice-svetovar.webp</image:loc>
       <image:caption>Dobová kolorovaná pohlednice pivovaru Světovar v Plzni</image:caption>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://tomaskruta.dev/projects/robo2026/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://tomaskruta.dev/projects/robo2026/gallery/draha.png</image:loc>
       <image:caption>Půdorys soutěžní dráhy ROBO2026</image:caption>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://tomaskruta.dev/projects/technika-ma-zlate-dno-2026/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://tomaskruta.dev/projects/technika-ma-zlate-dno-2026/gallery/tmz-5.jpg</image:loc>
       <image:caption>Čtyři členové týmů před vchodem s diplomy a zapisovačem z Merkuru</image:caption>
