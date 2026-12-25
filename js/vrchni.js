@@ -1,6 +1,7 @@
 /* Vrchní (the ROBO2026 waiter robot) drives along the bottom edge as the page scrolls.
    Position follows scroll progress, wheels turn by the distance driven, the water in the cup
-   leans with acceleration and the eye blinks now and then. Click → the ROBO2026 page. */
+   leans with acceleration and the eye blinks now and then. It shows up only while
+   the page moves and at the very end, so it does not cover text. Click → the ROBO2026 page. */
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -59,9 +60,25 @@
     raf = Math.abs(t - x) > 0.3 || Math.abs(tilt) > 0.05 ? requestAnimationFrame(frame) : 0;
   }
   const wake = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } };
-  addEventListener('scroll', wake, { passive: true });
+
+  // Leave shortly after the scrolling stops, except at the end of the page.
+  let parkTimer = 0;
+  const atEnd = () => document.documentElement.scrollHeight - innerHeight - scrollY < 4;
+  const park = () => {
+    if (atEnd()) return;
+    if (a.matches(':hover')) { parkTimer = setTimeout(park, 900); return; }
+    a.classList.add('is-away');
+  };
+  const show = () => {
+    a.classList.remove('is-away');
+    clearTimeout(parkTimer);
+    parkTimer = setTimeout(park, 900);
+  };
+
+  addEventListener('scroll', () => { show(); wake(); }, { passive: true });
   addEventListener('resize', wake);
   x = target(); wake();
+  a.classList.add('is-away');
 
   // blink every few seconds
   const blink = () => {

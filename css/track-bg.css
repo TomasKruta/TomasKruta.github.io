@@ -1,17 +1,23 @@
 /* ROBO2026 page: the competition course as a big orange line drawing in the right margin.
-   Fixed layer, panned with the scroll where supported, faded out towards the text column. */
+   On desktop it fills only the space right of the text column (--s3d-* in scroll3d.css). */
 html.page-robo::before {
   content: "";
   position: absolute; z-index: -1; pointer-events: none;
   top: 56px; right: 0;
-  width: min(1000px, calc(100vw - 480px));
+  width: min(1000px, calc(100vw - var(--s3d-gutter, 9vw) - var(--s3d-col, 50vw) - 48px));
   aspect-ratio: 4000 / 1950;
   background: url("../projects/robo2026/draha.svg") no-repeat 100% 0 / contain;
   opacity: 0.8;
 }
 @media (max-width: 1099px) {
-  html.page-robo::before { width: 100%; right: 0; top: 150px; opacity: 0.25; }
+  /* No free margin here, so the course goes behind the 3D model instead of the text. */
+  html.page-robo::before { content: none; }
+  html.page-robo .s3d__stage::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: url("../projects/robo2026/draha.svg") no-repeat 50% 0 / contain;
+    opacity: 0.45;
+  }
 }
 
-html.page-robo { background: var(--color-bg, #161826); }
+html.page-robo { background: var(--color-bg); }
 html.page-robo body { background: transparent; }
